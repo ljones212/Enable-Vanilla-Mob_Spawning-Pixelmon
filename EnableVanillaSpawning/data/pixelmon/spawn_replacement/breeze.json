@@ -1,0 +1,18 @@
+{
+    "detection": {
+      "type": "pixelmon:simple",
+      "types": [
+        "minecraft:breeze"
+      ]
+    },
+    "replacement": {
+      "type": "pixelmon:simple",
+      "replacements": [
+        "tornadus boss:rare",
+        "thundurus boss:rare",
+        "landorus boss:rare",
+        "enamorus boss:rare"
+      ]
+    }
+  }
+  
